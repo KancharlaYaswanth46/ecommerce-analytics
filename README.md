@@ -1,5 +1,7 @@
 # E-commerce Sales Analytics
 
+**Live app:** https://ecommerce-sales-rfm.streamlit.app
+
 SQL analysis of a UK online gift shop, RFM customer segmentation, and the analysis
 of a real randomized marketing experiment, shown in a Streamlit dashboard.
 
