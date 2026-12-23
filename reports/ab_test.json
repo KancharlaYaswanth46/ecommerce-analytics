@@ -1,0 +1,72 @@
+{
+  "customers": 64000,
+  "groups": {
+    "Womens E-Mail": 21387,
+    "Mens E-Mail": 21307,
+    "No E-Mail": 21306
+  },
+  "split_check_p": 0.9036929575604196,
+  "balance": {
+    "Mens E-Mail": {
+      "recency": 5.774,
+      "history": 242.836,
+      "mens": 0.551,
+      "womens": 0.551,
+      "newbie": 0.502
+    },
+    "No E-Mail": {
+      "recency": 5.75,
+      "history": 240.883,
+      "mens": 0.553,
+      "womens": 0.548,
+      "newbie": 0.502
+    },
+    "Womens E-Mail": {
+      "recency": 5.768,
+      "history": 242.537,
+      "mens": 0.549,
+      "womens": 0.55,
+      "newbie": 0.503
+    }
+  },
+  "tests": [
+    {
+      "email": "Mens E-Mail",
+      "rate": 0.01253109306800582,
+      "control_rate": 0.005726086548390125,
+      "difference": 0.006805006519615695,
+      "diff_low": 0.005000138215573684,
+      "diff_high": 0.008609874823657705,
+      "relative_lift": 1.188421876286328,
+      "z": 7.385114410925771,
+      "p_value": 1.5232235005955427e-13,
+      "visit_rate": 0.18275684047496127,
+      "control_visit_rate": 0.10616727682343002,
+      "spend": 1.422616511005773,
+      "control_spend": 0.6527893551112363,
+      "spend_diff_low": 0.4851397325684075,
+      "spend_diff_high": 1.0545145792206658,
+      "spend_p": 1.1638149682254859e-07,
+      "p_adjusted": 3.0464470011910854e-13
+    },
+    {
+      "email": "Womens E-Mail",
+      "rate": 0.008837144059475383,
+      "control_rate": 0.005726086548390125,
+      "difference": 0.003111057511085258,
+      "diff_low": 0.0014986481930026369,
+      "diff_high": 0.004723466829167879,
+      "relative_lift": 0.5433130436982172,
+      "z": 3.77956095835785,
+      "p_value": 0.00015710512910668448,
+      "visit_rate": 0.151400383410483,
+      "control_visit_rate": 0.10616727682343002,
+      "spend": 1.0772015710478329,
+      "control_spend": 0.6527893551112363,
+      "spend_diff_low": 0.16895678988377866,
+      "spend_diff_high": 0.6798676419894145,
+      "spend_p": 0.0011293971023632519,
+      "p_adjusted": 0.00015710512910668448
+    }
+  ]
+}

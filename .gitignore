@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.pytest_cache/
+data/online_retail_ii.zip
+data/retail.db
+data/hillstrom.csv.gz

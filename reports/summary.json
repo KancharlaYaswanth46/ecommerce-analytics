@@ -1,0 +1,15 @@
+{
+  "raw_rows": 1067371,
+  "overlap_rows": 22523,
+  "duplicate_rows": 11812,
+  "loaded_rows": 1033036,
+  "clean_lines": 1021128.0,
+  "orders": 39516.0,
+  "net_revenue": 18926266.18,
+  "cancelled_revenue": 716425.97,
+  "revenue_without_customer_pct": 13.6,
+  "year1_revenue": 9155346.47,
+  "year2_revenue": 9330523.44,
+  "year_growth_pct": 1.9,
+  "rfm_customers": 5832
+}
